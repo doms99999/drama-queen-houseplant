@@ -6,10 +6,10 @@
 
 ## The entry
 
-> Water me soon, or I will haunt this apartment. I am dying. I have had weeks to plan. I will be excellent at it.
+> Let the record show: nineteen days, no water, and the defendant walked past me twice today holding a full glass. For himself.
 
-One line, maximum melodrama: a dying houseplant converts weeks of neglect into a haunting threat, delivered deadpan. The grievance stays present-tense, the stakes are doom, and the final sentence lands the turn — the plant is not begging, it is scheduling.
+The plant is no longer begging — it is testifying. The courtroom framing ("Let the record show", "the defendant") turns nineteen days of neglect into evidence, and the evidence is damning in a specific way: not just no water, but a full glass carried past, twice, today. The final two words, "For himself," deliver the verdict — the water existed, it was simply never for the plant. Specific numbers and a witnessed detail make the melodrama credible instead of vague, and the deadpan legal register keeps the joke dry. The drama is not that the plant is dying; it is that the plant kept receipts.
 
 ## How it runs
 
-`main.ts` writes the entry line to `entry.txt` in the directory named by `MAKEFUN_OUTPUT_DIR` (falling back to `/output`), creating the directory if needed. The output is deterministic: every run produces byte-identical text, 111 characters, inside the 1–140 gate.
+`main.ts` writes the entry line to `entry.txt` in the directory named by `MAKEFUN_OUTPUT_DIR` (falling back to `/output`), creating the directory if needed. The output is deterministic: every run produces byte-identical text, 125 characters with no trailing newline, inside the 1–140 gate.
